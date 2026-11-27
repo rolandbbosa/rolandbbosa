@@ -4,249 +4,225 @@
 <meta name="google-site-verification" content="NzN_Ao1428DaasOyVe2c0Pt6fwy2ep97XDUgVbkBv4c" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Roland Bbosa — Full-Stack Developer &amp; Visual Designer</title>
-<meta name="description" content="Roland Bbosa builds responsive websites, automation, brand identities and 3D concept art." />
+<title>Roland Bbosa — Full-Stack Developer, Visual Designer &amp; Founder of Fortisug</title>
+<meta name="description" content="Roland Bbosa is a full-stack developer, visual designer and the founder & CEO of Fortisug. He builds websites, Python automation and brand identities." />
+<meta name="author" content="Roland Bbosa" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Roland Bbosa — Full-Stack Developer | Visual Designer | Founder & CEO of Fortisug" />
+<meta property="og:description" content="Websites, automation and brand design from a developer who also leads his own company, Fortisug." />
+<meta property="og:image" content="rolandbbosa.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="theme-color" content="#14120f" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <style>
   :root{
-    --bg:#14120f;
-    --bg-elev:#1b1814;
-    --card:#211d18;
-    --card-hi:#282319;
-    --text:#ece4d8;
-    --mute:#a79c8d;
-    --clay:#cc823f;
-    --clay-soft:rgba(204,130,63,0.16);
-    --teal:#5fa89e;
-    --teal-soft:rgba(95,168,158,0.14);
-    --line:rgba(236,228,216,0.09);
-    --facet:14px;
+    --bg:#14120f; --bg-elev:#1b1814; --card:#211d18; --card-hi:#282319;
+    --text:#ece4d8; --mute:#a79c8d;
+    --clay:#cc823f; --clay-soft:rgba(204,130,63,.16);
+    --teal:#5fa89e; --teal-soft:rgba(95,168,158,.14);
+    --line:rgba(236,228,216,.09); --facet:14px;
   }
   *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
+  html{scroll-behavior:smooth; scroll-padding-top:76px;}
   body{
-    margin:0;
-    background:
-      radial-gradient(1100px 620px at 8% -6%, rgba(204,130,63,0.10), transparent 55%),
-      radial-gradient(900px 700px at 96% 10%, rgba(95,168,158,0.08), transparent 50%),
-      var(--bg);
-    color:var(--text);
-    font-family:'Inter',system-ui,sans-serif;
-    line-height:1.7;
-    -webkit-font-smoothing:antialiased;
+    margin:0; color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;
+    background:radial-gradient(1100px 620px at 8% -6%,rgba(204,130,63,.10),transparent 55%),radial-gradient(900px 700px at 96% 10%,rgba(95,168,158,.08),transparent 50%),var(--bg);
   }
-  h1,h2,h3{font-family:'Fraunces',serif; margin:0; color:var(--text); font-weight:600;}
+  h1,h2,h3{font-family:'Fraunces',serif; margin:0; font-weight:600;}
   em{font-family:'Fraunces',serif; font-style:italic; color:var(--clay);}
   .mono{font-family:'IBM Plex Mono',monospace; letter-spacing:.06em;}
   .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
-  a{color:inherit;}
-  img{display:block; max-width:100%;}
+  a{color:inherit;} img{display:block; max-width:100%; height:auto;}
+  .skip{position:absolute; left:-999px; top:8px; background:var(--clay); color:#14120f; padding:8px 14px; z-index:100;}
+  .skip:focus{left:8px;}
 
-  /* facet — signature chiseled-corner motif, echoing low-poly sculpting */
-  .facet{
-    clip-path:polygon(var(--facet) 0, 100% 0, 100% calc(100% - var(--facet)), calc(100% - var(--facet)) 100%, 0 100%, 0 var(--facet));
-    position:relative;
-  }
-  .facet::before{
-    content:"";
-    position:absolute; inset:0;
-    clip-path:polygon(var(--facet) 0, 100% 0, 100% calc(100% - var(--facet)), calc(100% - var(--facet)) 100%, 0 100%, 0 var(--facet));
-    padding:1px;
-    background:linear-gradient(135deg, rgba(236,228,216,0.18), rgba(236,228,216,0.02));
-    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite:xor; mask-composite:exclude;
-    pointer-events:none;
-  }
+  .facet{clip-path:polygon(var(--facet) 0,100% 0,100% calc(100% - var(--facet)),calc(100% - var(--facet)) 100%,0 100%,0 var(--facet));}
 
   /* nav */
-  .top{
-    position:sticky; top:0; z-index:40;
-    background:rgba(20,18,15,0.72); backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
-  }
-  .top-row{display:flex; align-items:center; justify-content:space-between; padding:16px 0;}
-  .brand{font-family:'Fraunces',serif; font-weight:600; font-size:1.05rem;}
+  .top{position:sticky; top:0; z-index:40; background:rgba(20,18,15,.78); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);}
+  .top-row{display:flex; align-items:center; justify-content:space-between; padding:14px 24px;}
+  .brand{font-family:'Fraunces',serif; font-weight:600; font-size:1.05rem; text-decoration:none;}
   .brand span{color:var(--clay);}
-  .top nav{display:flex; gap:26px;}
-  .top nav a{font-size:.86rem; color:var(--mute); text-decoration:none; transition:color .2s ease;}
-  .top nav a:hover{color:var(--text);}
+  .nav-toggle{display:none; background:none; border:1px solid var(--line); color:var(--text); width:42px; height:42px; cursor:pointer; font-size:1.1rem;}
+  .top nav{display:flex; gap:24px;}
+  .top nav a{font-size:.86rem; color:var(--mute); text-decoration:none; transition:color .2s;}
+  .top nav a:hover,.top nav a.active{color:var(--text);}
+  .top nav a.active{border-bottom:1px solid var(--clay);}
+  @media(max-width:820px){
+    .nav-toggle{display:block;}
+    .top nav{display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0; background:var(--bg-elev); border-bottom:1px solid var(--line);}
+    .top nav.open{display:flex;}
+    .top nav a{padding:14px 24px; border-top:1px solid var(--line);}
+  }
 
   /* hero */
-  .hero{padding:88px 0 64px; display:grid; grid-template-columns:1fr; gap:48px; align-items:center;}
-  @media(min-width:900px){.hero{grid-template-columns:1.15fr 0.85fr; padding:120px 0 88px;}}
-  .eyebrow{color:var(--teal); font-size:.82rem; display:inline-flex; gap:10px; align-items:center;}
-  .eyebrow::before{content:""; width:22px; height:1px; background:var(--teal); display:inline-block;}
+  .hero{padding:80px 0 56px; display:grid; gap:48px; align-items:center;}
+  @media(min-width:900px){.hero{grid-template-columns:1.2fr .8fr; padding:112px 0 80px;}}
+  .eyebrow{color:var(--teal); font-size:.78rem; display:inline-flex; gap:10px; align-items:center; margin:0;}
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--teal);}
   .hero h1{font-size:clamp(2.4rem,5vw,3.6rem); line-height:1.08; margin-top:18px;}
-  .hero p.lede{color:var(--mute); max-width:52ch; margin-top:20px; font-size:1.05rem;}
+  .lede{color:var(--mute); max-width:56ch; margin-top:20px; font-size:1.05rem;}
   .cta-row{display:flex; flex-wrap:wrap; gap:14px; margin-top:32px;}
-  .btn{
-    display:inline-flex; align-items:center; gap:10px;
-    padding:13px 24px; font-size:.92rem; font-weight:500;
-    text-decoration:none; background:var(--card); color:var(--text);
-    border:1px solid var(--line); transition:transform .25s ease, background .25s ease, border-color .25s ease;
-  }
+  .btn{display:inline-flex; align-items:center; gap:10px; padding:13px 24px; font-size:.92rem; font-weight:500; text-decoration:none; background:var(--card); color:var(--text); border:1px solid var(--line); transition:transform .25s,background .25s,border-color .25s;}
   .btn:hover{transform:translateY(-3px); border-color:var(--clay);}
   .btn.primary{background:var(--clay); color:#14120f; border-color:var(--clay); font-weight:600;}
   .btn.primary:hover{background:#e0954f;}
-
   .portrait-wrap{position:relative; justify-self:center;}
-  .portrait{
-    width:260px; height:260px; object-fit:cover;
-    clip-path:polygon(24px 0,calc(100% - 24px) 0,100% 24px,100% calc(100% - 24px),calc(100% - 24px) 100%,24px 100%,0 calc(100% - 24px),0 24px);
-    position:relative; z-index:2;
-    border:2px solid var(--clay);
-  }
-  .portrait-backing{
-    position:absolute; inset:16px -16px -16px 16px;
-    clip-path:polygon(24px 0,calc(100% - 24px) 0,100% 24px,100% calc(100% - 24px),calc(100% - 24px) 100%,24px 100%,0 calc(100% - 24px),0 24px);
-    background:linear-gradient(135deg, var(--teal-soft), transparent 70%);
-    border:1px solid var(--line); z-index:1;
-  }
+  .portrait,.portrait-backing{clip-path:polygon(24px 0,calc(100% - 24px) 0,100% 24px,100% calc(100% - 24px),calc(100% - 24px) 100%,24px 100%,0 calc(100% - 24px),0 24px);}
+  .portrait{width:280px; height:280px; object-fit:cover; position:relative; z-index:2; border:2px solid var(--clay);}
+  .portrait-backing{position:absolute; inset:16px -16px -16px 16px; background:linear-gradient(135deg,var(--teal-soft),transparent 70%); border:1px solid var(--line); z-index:1;}
 
-  /* section shell */
+  /* sections */
   section{padding:64px 0;}
-  .section-head{display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:36px;}
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:36px; padding-top:20px; border-top:1px solid var(--line);}
   .section-head .mono{color:var(--teal); font-size:.78rem;}
   .section-head h2{font-size:1.9rem;}
-  .rule{border:none; border-top:1px solid var(--line); margin:0;}
 
-  /* contact chips */
-  .chips{display:flex; flex-wrap:wrap; gap:12px; margin-top:8px;}
-  .chip{
-    display:inline-flex; align-items:center; gap:9px;
-    padding:10px 18px; background:var(--card); border:1px solid var(--line);
-    text-decoration:none; font-size:.86rem; color:var(--text);
-    transition:transform .22s ease, border-color .22s ease, color .22s ease;
-  }
-  .chip i{color:var(--clay);}
-  .chip:hover{transform:translateY(-3px); border-color:var(--teal); color:var(--teal);}
-
-  /* summary strip */
   .summary-card{padding:36px; background:var(--card); border:1px solid var(--line);}
   .summary-top{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap;}
   .pill{font-size:.82rem; padding:7px 16px; background:var(--clay-soft); color:var(--clay); font-weight:500;}
-  .summary-card p{color:var(--mute); margin-top:16px; max-width:70ch;}
+  .summary-card p{color:var(--mute); margin:16px 0 0; max-width:76ch;}
+  .summary-card p.label{color:var(--teal); font-size:.8rem; margin:0;}
 
   /* timeline */
   .timeline{display:grid; gap:2px; background:var(--line); border:1px solid var(--line);}
-  .tl-item{background:var(--bg-elev); padding:30px 28px; display:grid; grid-template-columns:56px 1fr; gap:22px;}
-  .tl-num{font-family:'IBM Plex Mono',monospace; color:var(--teal); font-size:1.1rem; padding-top:2px;}
+  .tl-item{background:var(--bg-elev); padding:30px 28px; display:grid; grid-template-columns:48px 1fr; gap:20px;}
+  .tl-item.lead{background:linear-gradient(135deg,var(--clay-soft),var(--bg-elev) 60%);}
+  .tl-num{font-family:'IBM Plex Mono',monospace; color:var(--teal); font-size:1.1rem;}
   .tl-item h3{font-size:1.2rem;}
-  .tl-meta{color:var(--mute); font-size:.85rem; margin-top:4px;}
+  .tl-meta{color:var(--mute); font-size:.85rem; margin:4px 0 0;}
   .tl-item ul{margin:14px 0 0; padding-left:18px; color:var(--mute);}
-  .tl-item li{margin-bottom:6px;}
-  .tl-item li::marker{color:var(--clay);}
+  .tl-item li{margin-bottom:6px;} .tl-item li::marker{color:var(--clay);}
 
-  /* skills grid */
-  .skills-grid{display:grid; grid-template-columns:1fr; gap:18px;}
+  /* Fortisug */
+  .fortis{position:relative; padding:44px 36px; background:linear-gradient(135deg,var(--card-hi),var(--bg-elev)); border:1px solid rgba(204,130,63,.35); overflow:hidden;}
+  .fortis::after{content:""; position:absolute; right:-60px; top:-60px; width:220px; height:220px; background:var(--clay-soft); transform:rotate(45deg);}
+  .fortis > *{position:relative; z-index:1;}
+  .fortis .role{display:inline-block; font-size:.76rem; color:var(--clay); background:var(--clay-soft); padding:6px 14px;}
+  .fortis h3{font-size:1.7rem; margin-top:16px;}
+  .fortis p{color:var(--mute); max-width:70ch;}
+  .f-grid{display:grid; gap:16px; margin-top:28px;}
+  @media(min-width:760px){.f-grid{grid-template-columns:repeat(3,1fr);}}
+  .f-box{padding:20px; background:rgba(20,18,15,.55); border:1px solid var(--line);}
+  .f-box h4{font-family:'IBM Plex Mono',monospace; font-size:.74rem; letter-spacing:.06em; color:var(--teal); margin:0 0 8px; font-weight:500;}
+  .f-box p{margin:0; font-size:.92rem;}
+  .ph{color:var(--mute); font-style:italic; opacity:.8;}
+
+  /* skills */
+  .skills-grid{display:grid; gap:18px;}
   @media(min-width:720px){.skills-grid{grid-template-columns:1fr 1fr;}}
-  .skill-card{
-    background:var(--card); border:1px solid var(--line); padding:28px;
-    transition:transform .35s ease, background .35s ease, border-color .35s ease; will-change:transform;
-  }
+  .skill-card{background:var(--card); border:1px solid var(--line); padding:28px; transition:transform .35s,background .35s,border-color .35s;}
   .skill-card:hover{background:var(--card-hi); border-color:var(--clay);}
   .skill-card i{color:var(--teal); font-size:1.3rem;}
   .skill-card h3{font-size:1.1rem; margin-top:14px;}
-  .skill-card p{color:var(--mute); font-size:.92rem; margin-top:8px;}
+  .skill-card p{color:var(--mute); font-size:.92rem; margin:8px 0 0;}
   .tag-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
   .tag{font-family:'IBM Plex Mono',monospace; font-size:.72rem; padding:5px 10px; background:var(--bg-elev); color:var(--mute); border:1px solid var(--line);}
 
   /* education */
   .edu-grid{display:grid; gap:18px;}
-  @media(min-width:720px){.edu-grid{grid-template-columns:1fr 1fr;}}
+  @media(min-width:720px){.edu-grid{grid-template-columns:repeat(3,1fr);}}
   .edu-card{padding:26px; background:var(--card); border:1px solid var(--line);}
-  .edu-card h3{font-size:1.05rem;}
-  .edu-card .mono{color:var(--clay); font-size:.75rem;}
-  .edu-card p{color:var(--mute); margin-top:10px; font-size:.92rem;}
+  .edu-card .mono{color:var(--clay); font-size:.75rem; margin:0;}
+  .edu-card h3{font-size:1.05rem; margin-top:6px;}
+  .edu-card p{color:var(--mute); margin:10px 0 0; font-size:.92rem;}
 
-  footer{padding:48px 0 64px; border-top:1px solid var(--line); margin-top:24px;}
-  .foot-row{display:flex; flex-wrap:wrap; justify-content:space-between; gap:24px; align-items:center;}
+  /* contact */
+  .chips{display:flex; flex-wrap:wrap; gap:12px;}
+  .chip{display:inline-flex; align-items:center; gap:9px; padding:10px 18px; background:var(--card); border:1px solid var(--line); text-decoration:none; font-size:.86rem; transition:transform .22s,border-color .22s,color .22s;}
+  .chip i{color:var(--clay);}
+  .chip:hover{transform:translateY(-3px); border-color:var(--teal); color:var(--teal);}
+  footer{padding:40px 0 56px; border-top:1px solid var(--line);}
+  .foot-row{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; align-items:center;}
   .foot-row p{color:var(--mute); font-size:.85rem; margin:0;}
 
-  /* reveal-on-scroll */
-  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease;}
-  .reveal.in{opacity:1; transform:translateY(0);}
-
-  @media (prefers-reduced-motion: reduce){
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s,transform .7s;}
+  .reveal.in{opacity:1; transform:none;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--teal); outline-offset:3px;}
+  @media(prefers-reduced-motion:reduce){
     html{scroll-behavior:auto;}
     .reveal{opacity:1; transform:none; transition:none;}
-    .btn:hover, .chip:hover, .skill-card:hover{transform:none;}
+    .btn:hover,.chip:hover,.skill-card:hover{transform:none;}
   }
-
-  a:focus-visible, button:focus-visible{outline:2px solid var(--teal); outline-offset:3px;}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="top">
-  <div class="wrap top-row">
-    <div class="brand">Roland <span>Bbosa</span></div>
-    <nav>
-      <a href="#work">Experience</a>
+<header class="top">
+  <div class="top-row">
+    <a class="brand" href="#top">Roland <span>Bbosa</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#fortisug">Fortisug</a>
       <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
-</div>
+</header>
 
-<main class="wrap">
+<main class="wrap" id="main">
 
-  <section class="hero">
+  <section class="hero" id="top">
     <div class="reveal in">
-      <p class="mono eyebrow">FULL-STACK DEVELOPER &amp; VISUAL DESIGNER</p>
-      <h1>Code and craft, <em>shaped</em> into one thing.</h1>
-      <p class="lede">I split my time between two worlds - building responsive websites and automating workflows on one side, designing brand identities and 3D concept art on the other. The fun part is bringing them together, so what you end up with doesn't just work well, it looks like someone actually thought about it. 8+ years working across HTML, CSS, JavaScript, PHP, Python, and ZBrush.</p>
+      <p class="mono eyebrow">FULL-STACK DEVELOPER · VISUAL DESIGNER · FOUNDER &amp; CEO</p>
+      <h1>Code, craft and <em>leadership</em>, shaped into one thing.</h1>
+      <p class="lede">I build digital experiences, develop technology solutions and lead Fortisug, the company I founded. Across websites, automation and brand design, my aim is the same: work that functions well and looks like someone genuinely thought it through.</p>
       <div class="cta-row">
-        <a class="btn primary" href="#work">See the work</a>
-        <a class="btn" href="mailto:bbosaroland@gmail.com">Email me</a>
+        <a class="btn primary" href="#experience">Explore My Work</a>
+        <a class="btn" href="#fortisug">Discover Fortisug</a>
       </div>
     </div>
     <div class="portrait-wrap reveal in">
-      <div class="portrait-backing"></div>
-      <img class="portrait" src="rolandbbosa.png" alt="Portrait of Roland Bbosa" />
+      <div class="portrait-backing" aria-hidden="true"></div>
+      <img class="portrait" src="rolandbbosa.png" alt="Portrait of Roland Bbosa" width="280" height="280" fetchpriority="high" decoding="async" />
     </div>
   </section>
 
-  <section id="contact">
-    <div class="section-head">
-      <h2>Get in touch</h2>
-      <span class="mono">// find me here</span>
-    </div>
-    <div class="chips">
-      <a class="chip" href="mailto:bbosaroland@gmail.com"><i class="fa-solid fa-envelope"></i>bbosaroland@gmail.com</a>
-      <a class="chip" href="https://github.com/rolandbbosa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a>
-      <a class="chip" href="https://www.linkedin.com/in/roland-bbosa-3a3b36363" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i>LinkedIn</a>
-      <a class="chip" href="https://x.com/bbosaroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-x w-5 h-5"></i>X</a>
-      <a class="chip" href="https://instagram.com/his.roland" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i>Instagram</a>
-      <a class="chip" href="https://pinterest.com/hisroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-pinterest"></i>Pinterest</a>
-      <a class="chip" href="https://www.snapchat.com/add/hisroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-snapchat"></i>Snapchat</a>
-    </div>
-  </section>
-
-  <section>
-    <div class="summary-card reveal">
+  <section id="about">
+    <div class="summary-card reveal facet">
       <div class="summary-top">
-        <p class="mono" style="color:var(--teal); font-size:.8rem;">PROFESSIONAL SUMMARY</p>
+        <p class="mono label">PROFESSIONAL SUMMARY</p>
         <span class="pill">8+ years experience</span>
       </div>
-      <p>I write clean code and build interfaces that make sense - not just for users, but for the business behind them. HTML, CSS, JavaScript, PHP, Python, MySQL. And because I come from a design background, how something looks and feels is never an afterthought.</p>
+      <p>I am a full-stack web developer and visual designer who also founded and leads Fortisug. On the technical side I work across frontend and backend engineering, website development, Python automation and database management with PHP and MySQL. On the creative side, my design background in branding and visual design means how something looks and feels is never an afterthought.</p>
+      <p>Running my own company has added business development, strategic planning and team leadership to that foundation, so I can build for users and think about the business behind them.</p>
     </div>
   </section>
 
-  <section id="work">
+  <section id="experience">
     <div class="section-head">
       <h2>Experience</h2>
-      <span class="mono">01 → 02, most recent first</span>
+      <span class="mono">01 → 03, most recent first</span>
     </div>
     <div class="timeline">
-      <article class="tl-item reveal">
+      <article class="tl-item lead reveal">
         <span class="tl-num">01</span>
         <div>
+          <h3>Founder &amp; Chief Executive Officer (CEO)</h3>
+          <p class="tl-meta">Fortisug — founded and led by me · Present</p>
+          <ul>
+            <li>Founded and established Fortisug.</li>
+            <li>Lead the company's strategic direction and vision.</li>
+            <li>Oversee business development and customer acquisition.</li>
+            <li>Direct the company's website development services.</li>
+            <li>Coordinate sales and business operations.</li>
+            <li>Build and manage the company's team.</li>
+            <li>Oversee brand development and market positioning.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="tl-item reveal">
+        <span class="tl-num">02</span>
+        <div>
           <h3>Web Developer</h3>
-          <p class="tl-meta">Freelance / Remote - 2021 to present</p>
+          <p class="tl-meta">Freelance / Remote — 2021 to present</p>
           <ul>
             <li>Designed and built responsive websites with modern HTML, CSS and JavaScript.</li>
             <li>Shipped customer-facing landing pages, portfolios and e-commerce templates with a strong visual hierarchy.</li>
@@ -255,10 +231,10 @@
         </div>
       </article>
       <article class="tl-item reveal">
-        <span class="tl-num">02</span>
+        <span class="tl-num">03</span>
         <div>
           <h3>Graphic Designer</h3>
-          <p class="tl-meta">Brand Projects - 2019 to present</p>
+          <p class="tl-meta">Brand Projects — 2019 to present</p>
           <ul>
             <li>Created brand identities, logos, social graphics and marketing collateral.</li>
             <li>Delivered visual systems that improved client recognition and consistency.</li>
@@ -269,62 +245,72 @@
     </div>
   </section>
 
-  <section id="skills">
+  <section id="fortisug">
     <div class="section-head">
-      <h2>Skills</h2>
-      <span class="mono">// what I build with</span>
+      <h2>Building Fortisug</h2>
+      <span class="mono">// the company I founded and lead</span>
     </div>
-    <div class="skills-grid">
-      <div class="skill-card reveal">
-        <i class="fa-solid fa-code"></i>
-        <h3>Front-end</h3>
-        <p>Responsive layouts and interfaces built to hold up across every screen size.</p>
-        <div class="tag-row">
-          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
-        </div>
+    <div class="fortis reveal facet">
+      <span class="mono role">FOUNDER &amp; CEO</span>
+      <h3>Fortisug</h3>
+      <p>Fortisug is my own company. I founded it and I lead it as CEO, setting its direction, directing its website development services and building the team behind it.</p>
+      <div class="f-grid">
+        <div class="f-box"><h4>BUSINESS FOCUS</h4><p>Website development and digital services for clients. <span class="ph">[Add a fuller description of Fortisug's focus.]</span></p></div>
+        <div class="f-box"><h4>SERVICES</h4><p><span class="ph">[List Fortisug's services here.]</span></p></div>
+        <div class="f-box"><h4>MISSION</h4><p><span class="ph">[Add Fortisug's mission statement here.]</span></p></div>
       </div>
-      <div class="skill-card reveal">
-        <i class="fa-solid fa-server"></i>
-        <h3>Back-end</h3>
-        <p>Server-side logic and data handling behind forms, content and workflows.</p>
-        <div class="tag-row">
-          <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">REST APIs</span>
-        </div>
-      </div>
-      <div class="skill-card reveal">
-        <i class="fa-solid fa-robot"></i>
-        <h3>Automation</h3>
-        <p>Scripts that take repetitive work off a client's plate, from data tasks to chatbots.</p>
-        <div class="tag-row">
-          <span class="tag">Python</span><span class="tag">Scripting</span><span class="tag">Chatbots</span>
-        </div>
-      </div>
-      <div class="skill-card reveal">
-        <i class="fa-solid fa-cube"></i>
-        <h3>Design &amp; 3D</h3>
-        <p>Brand identity and concept art, including 3D sculpting for immersive visuals.</p>
-        <div class="tag-row">
-          <span class="tag">Branding</span><span class="tag">Photoshop</span><span class="tag">ZBrush</span>
-        </div>
+      <div class="cta-row">
+        <!-- Replace href with Fortisug's official URL, then remove "off" styling -->
+        <span class="btn" aria-disabled="true" style="opacity:.6; cursor:not-allowed;"><i class="fa-solid fa-arrow-up-right-from-square"></i>Official website — URL to be added</span>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="skills">
     <div class="section-head">
-      <h2>Education &amp; Certifications</h2>
+      <h2>Skills</h2>
+      <span class="mono">// what I work with</span>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal"><i class="fa-solid fa-code" aria-hidden="true"></i><h3>Front-end</h3><p>Responsive layouts and interfaces built to hold up across every screen size.</p>
+        <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+      <div class="skill-card reveal"><i class="fa-solid fa-server" aria-hidden="true"></i><h3>Back-end</h3><p>Server-side logic and data handling behind forms, content and workflows.</p>
+        <div class="tag-row"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">REST APIs</span></div></div>
+      <div class="skill-card reveal"><i class="fa-solid fa-robot" aria-hidden="true"></i><h3>Automation</h3><p>Scripts that take repetitive work off a client's plate, from data tasks to chatbots.</p>
+        <div class="tag-row"><span class="tag">Python</span><span class="tag">Scripting</span><span class="tag">Chatbots</span></div></div>
+      <div class="skill-card reveal"><i class="fa-solid fa-cube" aria-hidden="true"></i><h3>Design</h3><p>Brand identity and concept art, including 3D sculpting for immersive visuals.</p>
+        <div class="tag-row"><span class="tag">Branding</span><span class="tag">Photoshop</span><span class="tag">ZBrush</span><span class="tag">Visual Design</span></div></div>
+      <div class="skill-card reveal" style="grid-column:1/-1;"><i class="fa-solid fa-chess-knight" aria-hidden="true"></i><h3>Business &amp; Leadership</h3><p>Skills built while founding and running Fortisug.</p>
+        <div class="tag-row"><span class="tag">Business Development</span><span class="tag">Strategic Planning</span><span class="tag">Sales Management</span><span class="tag">Entrepreneurship</span><span class="tag">Team Coordination</span></div></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-head">
+      <h2>Education &amp; Training</h2>
+      <span class="mono">// learning</span>
     </div>
     <div class="edu-grid">
-      <div class="edu-card reveal">
-        <p class="mono">2023</p>
-        <h3>Python Automation Bootcamp</h3>
-        <p>Practical automation, scripting and data handling.</p>
-      </div>
-      <div class="edu-card reveal">
-        <p class="mono">2018</p>
-        <h3>Web Development Training</h3>
-        <p>HTML, CSS, JavaScript, PHP and responsive design fundamentals.</p>
-      </div>
+      <div class="edu-card reveal"><p class="mono">FORMAL EDUCATION</p><h3>To be added</h3><p class="ph">Add your degree or diploma, institution and year here, if applicable.</p></div>
+      <div class="edu-card reveal"><p class="mono">TRAINING</p><h3>Web Development Training</h3><p>2018 — HTML, CSS, JavaScript, PHP and responsive design fundamentals.</p>
+        <h3 style="margin-top:18px;">Python Automation Bootcamp</h3><p>2023 — Practical automation, scripting and data handling.</p></div>
+      <div class="edu-card reveal"><p class="mono">CERTIFICATIONS</p><h3>To be added</h3><p class="ph">Add any formal certificates here, with issuer and year.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-head">
+      <h2>Get in touch</h2>
+      <span class="mono">// find me here</span>
+    </div>
+    <div class="chips">
+      <a class="chip" href="mailto:bbosaroland@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>bbosaroland@gmail.com</a>
+      <a class="chip" href="https://github.com/rolandbbosa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      <a class="chip" href="https://www.linkedin.com/in/roland-bbosa-3a3b36363" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+      <a class="chip" href="https://x.com/bbosaroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i>X</a>
+      <a class="chip" href="https://instagram.com/his.roland" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i>Instagram</a>
+      <a class="chip" href="https://pinterest.com/hisroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-pinterest" aria-hidden="true"></i>Pinterest</a>
+      <a class="chip" href="https://www.snapchat.com/add/hisroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-snapchat" aria-hidden="true"></i>Snapchat</a>
     </div>
   </section>
 
@@ -332,11 +318,11 @@
 
 <footer>
   <div class="wrap foot-row">
-    <p>© <span id="year"></span> Roland Bbosa. All rights reserved.</p>
-    <div class="chips" style="margin-top:0;">
-      <a class="chip" href="mailto:bbosaroland@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-      <a class="chip" href="https://github.com/rolandbbosa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-      <a class="chip" href="https://ug.linkedin.com/in/hisroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+    <p>© <span id="year"></span> Roland Bbosa · Founder &amp; CEO of Fortisug</p>
+    <div class="chips">
+      <a class="chip" href="mailto:bbosaroland@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a class="chip" href="https://github.com/rolandbbosa" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a class="chip" href="https://www.linkedin.com/in/roland-bbosa-3a3b36363" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
     </div>
   </div>
 </footer>
@@ -344,31 +330,45 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  // mobile nav
+  const toggle = document.getElementById('navToggle'), nav = document.getElementById('nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
+  }));
+
   // scroll reveal
   const revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window){
-    const io = new IntersectionObserver((entries)=>{
-      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {threshold:0.15});
-    revealEls.forEach(el=>io.observe(el));
-  } else {
-    revealEls.forEach(el=>el.classList.add('in'));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), {threshold: .12});
+    revealEls.forEach(el => io.observe(el));
+  } else revealEls.forEach(el => el.classList.add('in'));
+
+  // active nav link
+  const links = [...nav.querySelectorAll('a')];
+  if ('IntersectionObserver' in window) {
+    const so = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+    }), {rootMargin: '-45% 0px -50% 0px'});
+    links.forEach(l => { const s = document.querySelector(l.getAttribute('href')); if (s) so.observe(s); });
   }
 
-  // subtle tilt on skill cards, echoing the 3D-modeling craft — skipped for reduced motion
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!prefersReduced){
-    document.querySelectorAll('.skill-card').forEach(card=>{
-      card.addEventListener('mousemove', (e)=>{
+  // tilt on skill cards (skipped for reduced motion)
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.skill-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
         const r = card.getBoundingClientRect();
-        const x = (e.clientX - r.left)/r.width - 0.5;
-        const y = (e.clientY - r.top)/r.height - 0.5;
+        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
         card.style.transform = `perspective(600px) rotateX(${(-y*4).toFixed(2)}deg) rotateY(${(x*4).toFixed(2)}deg) translateY(-2px)`;
       });
-      card.addEventListener('mouseleave', ()=>{ card.style.transform = ''; });
+      card.addEventListener('mouseleave', () => { card.style.transform = ''; });
     });
   }
 </script>
-
 </body>
 </html>

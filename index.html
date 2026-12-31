@@ -4,18 +4,21 @@
 <meta name="google-site-verification" content="NzN_Ao1428DaasOyVe2c0Pt6fwy2ep97XDUgVbkBv4c" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Roland Bbosa — Full-Stack Developer, Visual Designer &amp; Founder of Fortisug</title>
-<meta name="description" content="Roland Bbosa is a full-stack developer, visual designer and the founder & CEO of Fortisug. He builds websites, Python automation and brand identities." />
+<title>Roland Bbosa | Web Developer, Business Manager &amp; Graphic Designer in Uganda</title>
+<meta name="description" content="Roland Bbosa is a web developer, business manager and graphic designer in Kampala, Uganda. Founder and CEO of Fortisug, providing website development and graphic design services." />
+<meta name="keywords" content="Roland Bbosa, web developer Uganda, web developer Kampala, business manager Uganda, graphic designer Kampala, Fortisug, website development, PHP developer, MySQL, HTML, CSS, JavaScript, Adobe Photoshop, sales management, project coordination" />
 <meta name="author" content="Roland Bbosa" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Roland Bbosa — Full-Stack Developer | Visual Designer | Founder & CEO of Fortisug" />
-<meta property="og:description" content="Websites, automation and brand design from a developer who also leads his own company, Fortisug." />
+<meta property="og:title" content="Roland Bbosa | Web Developer, Business Manager &amp; Graphic Designer" />
+<meta property="og:description" content="Roland Bbosa of Kampala, Uganda — Founder and CEO of Fortisug, specialising in web development, business management and graphic design." />
 <meta property="og:image" content="rolandbbosa.png" />
 <meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Roland Bbosa | Web Developer, Business Manager &amp; Graphic Designer" />
+<meta name="twitter:description" content="Web development, business management and graphic design services from Roland Bbosa and Fortisug in Kampala, Uganda." />
 <meta name="theme-color" content="#14120f" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <style>
   :root{
@@ -28,11 +31,11 @@
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth; scroll-padding-top:76px;}
   body{
-    margin:0; color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;
+    margin:0; color:var(--text); font-family:'IBM Plex Sans',system-ui,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;
     background:radial-gradient(1100px 620px at 8% -6%,rgba(204,130,63,.10),transparent 55%),radial-gradient(900px 700px at 96% 10%,rgba(95,168,158,.08),transparent 50%),var(--bg);
   }
-  h1,h2,h3{font-family:'Fraunces',serif; margin:0; font-weight:600;}
-  em{font-family:'Fraunces',serif; font-style:italic; color:var(--clay);}
+  h1,h2,h3{font-family:'DM Sans',system-ui,sans-serif; margin:0; font-weight:700; letter-spacing:-.02em;}
+  em{font-family:'DM Sans',system-ui,sans-serif; font-style:normal; color:var(--clay);}
   .mono{font-family:'IBM Plex Mono',monospace; letter-spacing:.06em;}
   .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
   a{color:inherit;} img{display:block; max-width:100%; height:auto;}
@@ -44,7 +47,7 @@
   /* nav */
   .top{position:sticky; top:0; z-index:40; background:rgba(20,18,15,.78); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);}
   .top-row{display:flex; align-items:center; justify-content:space-between; padding:14px 24px;}
-  .brand{font-family:'Fraunces',serif; font-weight:600; font-size:1.05rem; text-decoration:none;}
+  .brand{font-family:'DM Sans',system-ui,sans-serif; font-weight:700; font-size:1.05rem; text-decoration:none;}
   .brand span{color:var(--clay);}
   .nav-toggle{display:none; background:none; border:1px solid var(--line); color:var(--text); width:42px; height:42px; cursor:pointer; font-size:1.1rem;}
   .top nav{display:flex; gap:24px;}
@@ -134,6 +137,8 @@
   .chips{display:flex; flex-wrap:wrap; gap:12px;}
   .chip{display:inline-flex; align-items:center; gap:9px; padding:10px 18px; background:var(--card); border:1px solid var(--line); text-decoration:none; font-size:.86rem; transition:transform .22s,border-color .22s,color .22s;}
   .chip i{color:var(--clay);}
+  .x-icon{display:inline-flex; width:.9em; height:.9em; color:var(--clay); align-items:center; justify-content:center;}
+  .x-icon svg{display:block; width:100%; height:100%; fill:currentColor;}
   .chip:hover{transform:translateY(-3px); border-color:var(--teal); color:var(--teal);}
   footer{padding:40px 0 56px; border-top:1px solid var(--line);}
   .foot-row{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; align-items:center;}
@@ -162,6 +167,7 @@
       <a href="#fortisug">Fortisug</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
+      <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -171,12 +177,13 @@
 
   <section class="hero" id="top">
     <div class="reveal in">
-      <p class="mono eyebrow">FULL-STACK DEVELOPER · VISUAL DESIGNER · FOUNDER &amp; CEO</p>
-      <h1>Code, craft and <em>leadership</em>, shaped into one thing.</h1>
-      <p class="lede">I build digital experiences, develop technology solutions and lead Fortisug, the company I founded. Across websites, automation and brand design, my aim is the same: work that functions well and looks like someone genuinely thought it through.</p>
+      <p class="mono eyebrow">WEB DEVELOPER · BUSINESS MANAGER · GRAPHIC DESIGNER</p>
+      <h1>Building websites, <em>business systems</em> and visual identities.</h1>
+      <p class="lede">I am a business-minded professional based in Kampala, Uganda. I develop complete web solutions, manage operations and sales, and create practical visual designs through Fortisug.</p>
       <div class="cta-row">
         <a class="btn primary" href="#experience">Explore My Work</a>
         <a class="btn" href="#fortisug">Discover Fortisug</a>
+        <a class="btn" href="Roland_Bbosa_CV.pdf" download="Roland_Bbosa_CV.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i>Download CV</a>
       </div>
     </div>
     <div class="portrait-wrap reveal in">
@@ -189,32 +196,33 @@
     <div class="summary-card reveal facet">
       <div class="summary-top">
         <p class="mono label">PROFESSIONAL SUMMARY</p>
-        <span class="pill">8+ years experience</span>
+        <span class="pill">Approximately 5 years in web development</span>
       </div>
-      <p>I am a full-stack web developer and visual designer who also founded and leads Fortisug. On the technical side I work across frontend and backend engineering, website development, Python automation and database management with PHP and MySQL. On the creative side, my design background in branding and visual design means how something looks and feels is never an afterthought.</p>
-      <p>Running my own company has added business development, strategic planning and team leadership to that foundation, so I can build for users and think about the business behind them.</p>
+      <p>I am a business-minded professional with practical experience in web development, business management, sales, customer service, graphic design and project coordination. I am the Founder and CEO of Fortisug, an operating business providing website development and graphic design services to paying customers.</p>
+      <p>I handle business decisions, daily operations, sales coordination, customer relationships, financial oversight and service delivery. I can independently develop and launch complete websites, connect databases, manage deployment and maintain online systems.</p>
+      <p>Born: 16 October</p>
     </div>
   </section>
 
   <section id="experience">
     <div class="section-head">
       <h2>Experience</h2>
-      <span class="mono">01 → 03, most recent first</span>
+      <span class="mono">01 → 04, most recent first</span>
     </div>
     <div class="timeline">
       <article class="tl-item lead reveal">
         <span class="tl-num">01</span>
         <div>
           <h3>Founder &amp; Chief Executive Officer (CEO)</h3>
-          <p class="tl-meta">Fortisug — founded and led by me · Present</p>
+          <p class="tl-meta">Fortisug · Kampala, Uganda · November 2026 – Present</p>
           <ul>
-            <li>Founded and established Fortisug.</li>
-            <li>Lead the company's strategic direction and vision.</li>
-            <li>Oversee business development and customer acquisition.</li>
-            <li>Direct the company's website development services.</li>
-            <li>Coordinate sales and business operations.</li>
-            <li>Build and manage the company's team.</li>
-            <li>Oversee brand development and market positioning.</li>
+            <li>Founded and manage an operating business providing website development and graphic design services to paying customers.</li>
+            <li>Make decisions concerning operations, service offerings, pricing, spending and business activities.</li>
+            <li>Recruit and coordinate approximately 50 remote, part-time, commission-based sales representatives.</li>
+            <li>Train representatives and assign responsibilities using established operating rules.</li>
+            <li>Designed and developed an internal platform for team activities, sales, commissions, payments and reports.</li>
+            <li>Monitor performance, manage team membership and communicate directly with customers.</li>
+            <li>Organise website and graphic design projects and oversee delivery and final handover.</li>
           </ul>
         </div>
       </article>
@@ -222,11 +230,11 @@
         <span class="tl-num">02</span>
         <div>
           <h3>Web Developer</h3>
-          <p class="tl-meta">Freelance / Remote — 2021 to present</p>
+          <p class="tl-meta">Freelance / Remote · Kampala, Uganda · 2021 – Present · Part-time</p>
           <ul>
-            <li>Designed and built responsive websites with modern HTML, CSS and JavaScript.</li>
-            <li>Shipped customer-facing landing pages, portfolios and e-commerce templates with a strong visual hierarchy.</li>
-            <li>Integrated PHP and MySQL for backend workflows, contact forms and content management.</li>
+            <li>Develop responsive business websites, landing pages, personal portfolios and e-commerce platforms.</li>
+            <li>Use HTML, CSS and JavaScript for interfaces and PHP and MySQL for backend features and databases.</li>
+            <li>Independently develop, test, deploy and maintain complete websites.</li>
           </ul>
         </div>
       </article>
@@ -234,11 +242,23 @@
         <span class="tl-num">03</span>
         <div>
           <h3>Graphic Designer</h3>
-          <p class="tl-meta">Brand Projects — 2019 to present</p>
+          <p class="tl-meta">Fortisug · Kampala, Uganda · November 2026 – Present</p>
           <ul>
-            <li>Created brand identities, logos, social graphics and marketing collateral.</li>
-            <li>Delivered visual systems that improved client recognition and consistency.</li>
-            <li>Worked with clients to turn business goals into clear design solutions.</li>
+            <li>Design logos and visual identities, posters, social media graphics and advertisements.</li>
+            <li>Edit and manipulate photographs using Adobe Photoshop and related software.</li>
+            <li>Turn customer ideas and business requirements into practical visual designs.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="tl-item reveal">
+        <span class="tl-num">04</span>
+        <div>
+          <h3>Property Management and Marketing Support</h3>
+          <p class="tl-meta">Family Property Business · Approximately one year</p>
+          <ul>
+            <li>Supported a residential apartment building through tenant communication, inspections and occupancy tracking.</li>
+            <li>Collected rent when required and helped supervise maintenance activities.</li>
+            <li>Managed the property's Google Business Profile, photography, descriptions, rental prices and apartment promotions.</li>
           </ul>
         </div>
       </article>
@@ -253,14 +273,11 @@
     <div class="fortis reveal facet">
       <span class="mono role">FOUNDER &amp; CEO</span>
       <h3>Fortisug</h3>
-      <p>Fortisug is my own company. I founded it and I lead it as CEO, setting its direction, directing its website development services and building the team behind it.</p>
+      <p>Fortisug is an operating business providing website development and graphic design services to paying customers. I founded the company and lead its daily operations, sales and service delivery.</p>
       <div class="f-grid">
-        <div class="f-box"><h4>BUSINESS FOCUS</h4><p>Helping businesses establish and strengthen their online presence through professionally designed and developed websites.</p></div>
-        <div class="f-box"><h4>SERVICES</h4><p>Website design and development, responsive business websites, and tailored web solutions.</p></div>
-        <div class="f-box"><h4>MISSION</h4><p>To help businesses use effective, accessible web solutions to present their work professionally and reach more people online.</p></div>
-      </div>
-      <div class="cta-row">
-        <a class="btn" href="https://fortisug.pages.dev/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Official website</a>
+        <div class="f-box"><h4>BUSINESS FOCUS</h4><p>Website development and graphic design services for paying customers.</p></div>
+        <div class="f-box"><h4>OPERATIONS</h4><p>Approximately 50 remote, part-time, commission-based sales representatives are recruited and coordinated through a structured team process.</p></div>
+        <div class="f-box"><h4>MANAGEMENT</h4><p>Internal systems track customer contacts, sales, performance, commissions, payments and business reports.</p></div>
       </div>
     </div>
   </section>
@@ -271,16 +288,16 @@
       <span class="mono">// what I work with</span>
     </div>
     <div class="skills-grid">
-      <div class="skill-card reveal"><i class="fa-solid fa-code" aria-hidden="true"></i><h3>Front-end</h3><p>Responsive layouts and interfaces built to hold up across every screen size.</p>
+      <div class="skill-card reveal"><i class="fa-solid fa-code" aria-hidden="true"></i><h3>Web Development</h3><p>Full-cycle development of responsive websites and web-based systems, from interface to database.</p>
         <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
-      <div class="skill-card reveal"><i class="fa-solid fa-server" aria-hidden="true"></i><h3>Back-end</h3><p>Server-side logic and data handling behind forms, content and workflows.</p>
-        <div class="tag-row"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">REST APIs</span></div></div>
-      <div class="skill-card reveal"><i class="fa-solid fa-robot" aria-hidden="true"></i><h3>Automation</h3><p>Scripts that take repetitive work off a client's plate, from data tasks to chatbots.</p>
-        <div class="tag-row"><span class="tag">Python</span><span class="tag">Scripting</span><span class="tag">Chatbots</span></div></div>
-      <div class="skill-card reveal"><i class="fa-solid fa-cube" aria-hidden="true"></i><h3>Design</h3><p>Brand identity and concept art, including 3D sculpting for immersive visuals.</p>
-        <div class="tag-row"><span class="tag">Branding</span><span class="tag">Photoshop</span><span class="tag">ZBrush</span><span class="tag">Visual Design</span></div></div>
-      <div class="skill-card reveal" style="grid-column:1/-1;"><i class="fa-solid fa-chess-knight" aria-hidden="true"></i><h3>Business &amp; Leadership</h3><p>Skills built while founding and running Fortisug.</p>
-        <div class="tag-row"><span class="tag">Business Development</span><span class="tag">Strategic Planning</span><span class="tag">Sales Management</span><span class="tag">Entrepreneurship</span><span class="tag">Team Coordination</span></div></div>
+      <div class="skill-card reveal"><i class="fa-solid fa-server" aria-hidden="true"></i><h3>Back-end &amp; Data</h3><p>Database development, server-side functionality, data organisation and reporting.</p>
+        <div class="tag-row"><span class="tag">PHP</span><span class="tag">Python</span><span class="tag">MySQL</span><span class="tag">Excel</span></div></div>
+      <div class="skill-card reveal"><i class="fa-solid fa-palette" aria-hidden="true"></i><h3>Graphic Design</h3><p>Logo design, brand identity development and promotional visual materials.</p>
+        <div class="tag-row"><span class="tag">Adobe Photoshop</span><span class="tag">Brand Identity</span><span class="tag">Marketing Design</span></div></div>
+      <div class="skill-card reveal"><i class="fa-solid fa-chess-knight" aria-hidden="true"></i><h3>Leadership &amp; Operations</h3><p>Business planning, team coordination, sales management and project delivery.</p>
+        <div class="tag-row"><span class="tag">Business Management</span><span class="tag">Team Leadership</span><span class="tag">Sales</span><span class="tag">Customer Service</span><span class="tag">Project Coordination</span></div></div>
+      <div class="skill-card reveal" style="grid-column:1/-1;"><i class="fa-solid fa-toolbox" aria-hidden="true"></i><h3>Administration &amp; Tools</h3><p>Structured administration, digital reporting and the tools used for business and development work.</p>
+        <div class="tag-row"><span class="tag">Microsoft Word</span><span class="tag">Microsoft Excel</span><span class="tag">Microsoft PowerPoint</span><span class="tag">Visual Studio Code</span><span class="tag">GitHub</span><span class="tag">Cloudflare</span><span class="tag">Google Business Profile</span></div></div>
     </div>
   </section>
 
@@ -290,10 +307,21 @@
       <span class="mono">// learning</span>
     </div>
     <div class="edu-grid">
-      <div class="edu-card reveal"><p class="mono">FORMAL EDUCATION</p><h3>Senior Six (S.6)</h3><p>Completed</p></div>
-      <div class="edu-card reveal"><p class="mono">TRAINING</p><h3>Web Development Training</h3><p>2018 — HTML, CSS, JavaScript, PHP and responsive design fundamentals.</p>
-        <h3 style="margin-top:18px;">Python Automation Bootcamp</h3><p>2023 — Practical automation, scripting and data handling.</p></div>
-      <div class="edu-card reveal"><p class="mono">CERTIFICATIONS</p><h3>Not yet listed ...</h3><p> </p></div>
+      <div class="edu-card reveal"><p class="mono">SENIOR SIX</p><h3>Buddo Secondary School</h3><p>Senior Six (S.6) · February 2025 – December 2026<br>Studies completed; examination results pending.</p></div>
+      <div class="edu-card reveal"><p class="mono">SENIOR FOUR</p><h3>London College of St. Lawrence</h3><p>Senior Four (S.4) · Maya, Uganda<br>February 2020 – December 2024</p></div>
+      <div class="edu-card reveal"><p class="mono">CONTACT</p><h3>References</h3><p>References available upon request.</p></div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="summary-card reveal facet">
+      <div class="summary-top">
+        <p class="mono label">CURRICULUM VITAE</p>
+      </div>
+      <p>Download my full CV for a complete overview of my experience, education and professional skills.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="Roland_Bbosa_CV.pdf" download="Roland_Bbosa_CV.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i>Download Resume PDF</a>
+      </div>
     </div>
   </section>
 
@@ -303,10 +331,11 @@
       <span class="mono">// find me here</span>
     </div>
     <div class="chips">
+      <a class="chip" href="tel:+256771456240"><i class="fa-solid fa-phone" aria-hidden="true"></i>0771456240</a>
       <a class="chip" href="mailto:bbosaroland@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>bbosaroland@gmail.com</a>
+      <a class="chip" href="https://bbosaroland.pages.dev/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Portfolio</a>
       <a class="chip" href="https://github.com/rolandbbosa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
-      <a class="chip" href="https://www.linkedin.com/in/roland-bbosa-3a3b36363" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
-      <a class="chip" href="https://x.com/bbosaroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i>X</a>
+      <a class="chip" href="https://x.com/bbosaroland" target="_blank" rel="noopener noreferrer"><span class="x-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817-5.967 6.817H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg></span>X</a>
       <a class="chip" href="https://instagram.com/his.roland" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i>Instagram</a>
       <a class="chip" href="https://pinterest.com/hisroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-pinterest" aria-hidden="true"></i>Pinterest</a>
       <a class="chip" href="https://www.snapchat.com/add/hisroland" target="_blank" rel="noopener noreferrer"><i class="fab fa-snapchat" aria-hidden="true"></i>Snapchat</a>
@@ -319,9 +348,13 @@
   <div class="wrap foot-row">
     <p>© <span id="year"></span> Roland Bbosa · Founder &amp; CEO of Fortisug</p>
     <div class="chips">
+      <a class="chip" href="tel:+256771456240" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
       <a class="chip" href="mailto:bbosaroland@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       <a class="chip" href="https://github.com/rolandbbosa" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-      <a class="chip" href="https://www.linkedin.com/in/roland-bbosa-3a3b36363" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a class="chip" href="https://x.com/bbosaroland" target="_blank" rel="noopener noreferrer" aria-label="X"><span class="x-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817-5.967 6.817H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg></span></a>
+      <a class="chip" href="https://instagram.com/his.roland" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a class="chip" href="https://pinterest.com/hisroland" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+      <a class="chip" href="https://www.snapchat.com/add/hisroland" target="_blank" rel="noopener noreferrer" aria-label="Snapchat"><i class="fab fa-snapchat"></i></a>
     </div>
   </div>
 </footer>
